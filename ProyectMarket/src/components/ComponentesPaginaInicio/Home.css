@@ -1,0 +1,113 @@
+body {
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(121, 9, 9, 1) 35%, rgba(255, 0, 55, 1) 100%);
+}
+
+.TituloHome {
+    color: azure;
+    justify-self: center;
+    box-shadow: 8px 8px 12px rgb(219, 255, 18);
+}
+
+.ImagenLogo {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+
+.Presentacion {
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(255, 251, 30);
+    justify-self: center;
+    box-shadow: 8px 8px 12px rgb(248, 249, 247);
+}
+
+.carousel-cont {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    left: 340px;
+}
+
+.ParrafoInicio {
+    color: aliceblue;
+    justify-self: center;
+}
+
+.TituloBoton {
+    color: rgb(255, 254, 254);
+    justify-self: center;
+    box-shadow: 8px 8px 12px rgb(189, 195, 21);
+}
+
+.BotonCrearSesion {
+    background-color: rgb(220, 215, 82);
+    box-shadow: 8px 8px 12px rgb(248, 249, 247);
+     justify-content: center;
+    align-items: center;
+    position: relative;
+    left: 700px;
+
+}
+/* Iconos de tienda  */ 
+section {
+  --col-orange: #d17842;
+  --col-dark: #0c0f14;
+  --col-darkGray: #52555a;
+  --col-gray: #aeaeae;
+
+  width: fit-content;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  background-color: var(--col-dark);
+  border-radius: 30px;
+}
+.label {
+  padding: 8px 18px;
+  transition: all 200ms;
+  display: inline-block;
+}
+
+.label input[type="radio"] {
+  display: none;
+}
+.label > svg {
+  transition: all 200ms;
+  fill: var(--col-gray);
+  width: 14px;
+}
+.label:hover:not(:has(input:checked)) > svg {
+  fill: #d17842;
+  opacity: 0.6;
+}
+.label::before {
+  content: "";
+  display: block;
+  width: 0%;
+  height: 2px;
+  border-radius: 5px;
+  position: relative;
+  left: 50%;
+  top: 20px;
+  background: var(--col-orange);
+  transition: all 200ms;
+}
+.label > svg {
+  transition: 300ms;
+  fill: var(--col-darkGray);
+  margin-top: 0;
+}
+.label:has(input:checked) > svg {
+  fill: var(--col-orange);
+  scale: 1.2;
+  margin-top: -5px;
+}
+
+.label:has(input:checked)::before {
+  width: 100%;
+  left: 0;
+  top: 25px;
+}

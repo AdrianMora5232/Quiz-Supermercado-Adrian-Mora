@@ -1,0 +1,52 @@
+{
+  "Usuarios": [
+    {
+      "id": "70b4",
+      "nombreUsuario": "Admin",
+      "correoUsuario": "admin@gmail.com",
+      "contraseñaUsuario": "123",
+      "telefonoUsuario": "88173512",
+      "rol": "Administrador"
+    },
+    {
+      "id": "98d1",
+      "nombreUsuario": "adrian",
+      "correoUsuario": "miniaseapa@gmail.com",
+      "contraseñaUsuario": "123",
+      "telefonoUsuario": "88173512",
+      "rol": "Usuario"
+    }
+  ],
+  "Productos": [
+    {
+      "nombreProducto": "Arroz",
+      "cantidadProducto": "30",
+      "precioProducto": "1000",
+      "id": "1"
+    },
+    {
+      "id": "8742",
+      "nombreProducto": "Papas",
+      "precioProducto": "2000",
+      "cantidadProducto": "40"
+    },
+    {
+      "id": "c716",
+      "nombreProducto": "Doritos",
+      "precioProducto": "1500",
+      "cantidadProducto": "60"
+    },
+    {
+      "id": "e94c",
+      "nombreProducto": "limon",
+      "precioProducto": "500",
+      "cantidadProducto": "60"
+    },
+    {
+      "id": "f8d0",
+      "nombreProducto": "Pala",
+      "precioProducto": "1500",
+      "cantidadProducto": "5"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+body{
+    background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(121, 9, 9, 1) 35%, rgba(255, 0, 55, 1) 100%);
+}
+
+.TituloPrincipalAdmin{
+    color: white;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(28, 114, 226, 0.937);
+    border-radius: 10px;
+    padding: 10px;
+}
+.ContenedorDatosAdmin{
+    color: rgb(227, 252, 3);
+    text-align: center;
+    box-shadow: 0 0 10px rgba(226, 38, 28, 0.937);
+    border-radius: 10px;
+    padding: 10px;
+}
+.NombreProducto{
+    background-color: rgb(150, 40, 40);
+    text-align: center;
+    box-shadow: 0 0 10px rgba(226, 38, 28, 0.937);
+    border-radius: 10px;
+    padding: 10px;
+}
+.PrecioProducto{
+    background-color: rgb(150, 40, 40);
+    text-align: center;
+    box-shadow: 0 0 10px rgba(226, 38, 28, 0.937);
+    border-radius: 10px;
+    padding: 10px;
+}
+.CantidadProducto{
+    background-color: rgb(150, 40, 40);
+    text-align: center;
+    box-shadow: 0 0 10px rgba(226, 38, 28, 0.937);
+    border-radius: 10px;
+    padding: 10px;
+}
+.BotonAgregarProducto{
+    background-color: rgb(140, 194, 25);
+    text-align: center;
+    box-shadow: 0 0 10px rgba(226, 38, 28, 0.937);
+    border-radius: 10px;
+    padding: 10px;
+}
+.NombreProducto{
+color: rgb(249, 180, 5);
+background-color: rgb(85, 85, 207);
+}
+.CantidadProducto{
+color: rgb(255, 251, 251);
+background-color: rgb(90, 214, 76);
+}
+
+.producto-card{
+    width: 70%;
+    margin: 0 auto;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.HeaderAdmin {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.BotonCerrarSesion {
+    background-color: rgb(226, 28, 28);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    transition: background-color 0.3s;
+}
+
+.BotonCerrarSesion:hover {
+    background-color: rgb(180, 20, 20);
+}

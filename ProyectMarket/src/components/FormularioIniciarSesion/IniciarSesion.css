@@ -1,0 +1,43 @@
+body{
+ background: #020024;
+    background: linear-gradient(90deg, rgba(2, 0, 36, 1) 0%, rgba(121, 9, 9, 1) 35%, rgba(255, 0, 55, 1) 100%);
+}
+.TituloRegistro{
+color: aliceblue;
+justify-self: center;
+
+}
+.FormInicio{
+    background-color: rgba(170, 10, 10, 0.885);
+justify-self: center;
+margin: 5%;
+padding: 5%;
+border-radius: 10%;
+box-shadow: 12px 12px 12px rgb(255, 18, 18)
+}
+.className{
+    background-color: rgb(164, 48, 48);
+}
+.classPasword{
+    background-color: rgb(164, 48, 48);
+}
+#SelectOption{
+    background-color: rgb(164, 48, 48);
+}
+.classUsuario{
+    background-color: darkblue;
+}
+.classAdmin{
+    background-color: darkgreen;
+}
+.BotonIniciar{
+    background-color: rgb(135, 167, 222);
+}
+.BotonVolverInicio{
+    background-color: rgb(145, 4, 32);
+   box-shadow: 8px 8px 12px rgb(248, 249, 247);
+     justify-content: center;
+    align-items: center;
+    position: relative;
+    
+}
